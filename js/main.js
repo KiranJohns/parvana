@@ -31,3 +31,14 @@ dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);play()})}
 document.addEventListener('visibilitychange',function(){document.hidden?clearInterval(t):play()});
 go(0);play();
 })();
+
+/* Tap a style photo to enlarge it */
+(function(){
+ var links=document.querySelectorAll('.style a');if(!links.length||!window.HTMLDialogElement)return;
+ var d=document.createElement('dialog');d.className='viewer';
+ d.innerHTML='<form method="dialog"><button>Close</button></form><img alt="">';
+ document.body.appendChild(d);
+ var big=d.querySelector('img');
+ links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();big.src=a.href;big.alt=a.querySelector('img').alt;d.showModal();});});
+ d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
