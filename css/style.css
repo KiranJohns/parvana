@@ -224,3 +224,124 @@ form{gap:16px}
 @keyframes zoomIn{from{transform:scale(1)}to{transform:scale(1.08)}}
 @keyframes zoomOut{from{transform:scale(1.08)}to{transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.sl,.sl:nth-of-type(1),.sl:nth-of-type(2){transform:none;animation:none!important}}
+
+/* Logos inside the existing brand strip */
+.strip-t{align-items:center;animation-duration:90s}
+.strip-t span{display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
+.strip-t img{height:46px;width:auto;display:block;flex-shrink:0}
+.strip-t img.lg-chip{background:#fff;border-radius:12px;padding:4px 8px}
+@media(max-width:700px){.strip-t img{height:38px}.strip-t span{gap:10px}}
+
+/* Partner label scroller (card style borrowed from the Chakra site) */
+
+/* Brand logo scroller: unified white logo square and name card */
+.brand-scroller-section{padding:54px 0 62px;overflow:hidden;background:#fbf8f5}
+.brand-scroller-heading{text-align:center;padding:0 22px 28px}
+.brand-scroller-heading h2{margin:7px 0 0;font-size:clamp(1.65rem,3vw,2.35rem)}
+.brand-marquee{width:100%;overflow:hidden;position:relative}
+.brand-track{display:flex;align-items:stretch;gap:20px;width:max-content;padding:4px 18px 14px;animation:brandScroll 42s linear infinite}
+.brand-marquee:hover .brand-track{animation-play-state:paused}
+.brand-card{width:208px;flex:0 0 208px;overflow:hidden;background:#fff;border:1px solid rgba(92,38,49,.10);border-radius:13px;box-shadow:0 8px 24px rgba(65,29,36,.07);text-align:center}
+.brand-logo{height:184px;width:100%;display:flex;align-items:center;justify-content:center;background:#fff;padding:22px 18px;box-sizing:border-box}
+.brand-logo img{display:block;width:82%;height:78%;max-width:146px;max-height:136px;object-fit:contain;object-position:center center;margin:auto}.brand-logo img.brand-logo-wide{width:94%;height:82%;max-width:178px;max-height:132px}
+.brand-name{min-height:45px;display:grid;place-items:center;padding:9px 8px;background:#fff;border-top:1px solid #eee7e4;color:var(--maroon,#5b1728);font:700 .78rem/1.25 var(--font-body,Arial);letter-spacing:.025em}
+@keyframes brandScroll{to{transform:translateX(-50%)}}
+@media(max-width:600px){.brand-scroller-section{padding:42px 0 48px}.brand-track{gap:14px;animation-duration:34s}.brand-card{width:172px;flex-basis:172px}.brand-logo{height:150px;padding:20px 14px}.brand-logo img{width:82%;height:76%;max-height:112px}.brand-logo img.brand-logo-wide{width:94%;height:80%;max-height:108px}.brand-name{min-height:44px;font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){.brand-track{animation:none}.brand-marquee{overflow-x:auto}}
+
+/* home hero */
+.phero{position:relative;isolation:isolate;overflow:hidden;min-height:660px;display:flex;align-items:center;background:#fff;color:#2d1a1f}
+.phero .wrap{width:min(1160px,90%);margin:auto}
+.pbg{position:absolute;inset:0 0 0 30%;z-index:-2;background:url(../images/warehouse-showroom-display.webp) center/cover}
+.phero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff 30%,rgba(255,255,255,.93) 42%,rgba(255,255,255,.55) 58%,rgba(255,255,255,.05) 80%)}
+.pcopy{position:relative;z-index:2;max-width:660px;padding:60px 0 170px}
+.peb{display:flex;gap:12px;align-items:center;margin-bottom:16px;font-size:12px;font-weight:800;letter-spacing:2px;color:#8e1530}
+.peb i{width:8px;height:8px;border-radius:50%;background:#8e1530;box-shadow:0 0 0 5px #8e153022}
+.phero h1{margin:0;font:800 clamp(40px,5.4vw,74px)/1.07 'Manrope',sans-serif;letter-spacing:-2px;color:#2d1a1f}
+.phero h1 span{display:block;background:linear-gradient(100deg,#3f0212,#c4506a,#72031f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pac{width:110px;height:6px;border-radius:9px;margin:24px 0;background:linear-gradient(90deg,#72031f,#e59aaa)}
+.phero p{max-width:525px;margin:0 0 28px;font-size:17px}
+.pacts{display:flex;flex-wrap:wrap;gap:12px}
+.pbtn{padding:13px 26px;border:1px solid #72031f;border-radius:40px;background:#72031f;color:#fff;font-weight:800;text-decoration:none}
+.pbtn.alt{background:#ffffffcc;color:#72031f}
+.ptrust{display:flex;align-items:center;margin-top:28px;font-size:13px}
+.ptrust b{display:grid;place-items:center;width:31px;height:31px;margin-right:-7px;border:2px solid #fff;border-radius:50%;background:#f4d3d9;color:#72031f}
+.ptrust span{margin-left:20px;font-weight:700}
+.pwave{position:absolute;left:0;bottom:-1px;width:100%;height:230px;z-index:1;pointer-events:none}
+.wrap.pquick{position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);margin-top:-30px;margin-bottom:24px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #72031f1a}
+.pquick a{padding:22px 10px;text-align:center;text-decoration:none;font-weight:700;color:var(--maroon)}
+@media(max-width:860px){.phero{min-height:0}.pbg{inset:0;opacity:.3}.phero:before{background:none}.pcopy{padding:40px 0 120px}.pwave{height:110px}.wrap.pquick{grid-template-columns:1fr 1fr;margin-top:0}}
+.phero p{color:#2d1a1f}
+/* hero label: 75% larger, moving gradient */
+.phero .peb{display:inline-block;font-size:21px;background:linear-gradient(90deg,#72031f,#d9647c,#c79a4b,#72031f) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pebflow 4s linear infinite}
+@keyframes pebflow{to{background-position:200% 0}}
+@media(max-width:380px){.phero .peb{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.phero .peb{animation:none}}
+
+/* Style gallery */
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px;margin:24px 0 40px}
+.style{margin:0}
+.style a{display:block;border-radius:12px;overflow:hidden;cursor:zoom-in}
+.style img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#styles{scroll-margin-top:70px}
+@media(max-width:800px){.styles{grid-template-columns:repeat(2,1fr);gap:18px 12px}}
+.viewer{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh}
+.viewer::backdrop{background:rgba(30,5,12,.88)}
+.viewer img{display:block;max-width:94vw;max-height:88vh}
+.viewer button{display:block;margin:0 0 8px auto;border:0;border-radius:20px;padding:8px 18px;background:#fff;cursor:pointer}
+
+/* Instagram */
+.social{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.35);border-radius:50%}
+.insta-card{position:relative;display:flex;align-items:center;gap:18px;margin-top:20px;color:#fff;text-decoration:none}
+.insta-card img{width:150px;height:auto;flex:none}
+.insta-card strong{display:block;margin-bottom:4px}
+@media(max-width:420px){.insta-card{flex-direction:column;text-align:center}.insta-card img{width:190px}}
+
+footer .footer-qr{display:inline-block;margin-top:6px}
+footer .footer-qr img{display:block;width:130px;height:auto;padding:0;border-radius:12px}
+
+
+/* Phone hero: clearer text, small matching buttons */
+@media(max-width:860px){
+ .pbg{opacity:.3}
+ .phero:before{background:linear-gradient(180deg,rgba(255,255,255,.88) 0,rgba(255,255,255,.82) 75%,rgba(255,255,255,0) 100%)}
+ .phero .peb{font-size:15px}
+ .phero h1{font-size:clamp(28px,8.6vw,44px);line-height:1.15;letter-spacing:-.5px}
+ .phero p{font-size:15.5px;line-height:1.65;margin-bottom:20px}
+ .pacts{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:330px}
+ .phero .pbtn{display:flex;align-items:center;justify-content:center;min-height:40px;padding:6px 8px;font-size:clamp(11px,3.2vw,13px);line-height:1.2;text-align:center;white-space:nowrap}
+}
+
+/* Hero: show more of the photo, flatter waves on phones */
+.pwave-m{display:none}
+.phero:before{background:linear-gradient(90deg,#fff 0,#fff 30%,rgba(255,255,255,.8) 43%,rgba(255,255,255,.3) 57%,rgba(255,255,255,0) 74%)}
+.phero p{text-shadow:0 0 6px #fff,0 0 12px #fff}
+@media(max-width:860px){
+ .pbg{opacity:.75}
+ .phero:before{background:linear-gradient(180deg,rgba(255,255,255,.74) 0,rgba(255,255,255,.66) 68%,rgba(255,255,255,.15) 100%)}
+ .phero h1{text-shadow:0 0 10px #fff}
+ .phero h1 span{text-shadow:none;filter:drop-shadow(0 0 5px #fff)}
+ .phero p{font-weight:500;text-shadow:0 0 4px #fff,0 0 8px #fff,0 0 12px #fff}
+ .phero .pwave{display:none}
+ .phero .pwave.pwave-m{display:block;height:84px}
+}
+
+
+/* Stitching line under the hero headline */
+.phero h1 span{display:inline-block;position:relative}
+.phero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:3px;background:repeating-linear-gradient(90deg,#8e1530 0 13px,transparent 13px 20px);animation:sew 14s linear infinite}
+.phero .pac{visibility:hidden}
+@keyframes sew{0%{clip-path:inset(0 100% 0 0);opacity:1}40%,88%{clip-path:inset(0);opacity:1}100%{clip-path:inset(0);opacity:0}}
+@media(prefers-reduced-motion:reduce){.phero h1 span::after{animation:none}}
+
+/* Slow gold ripples on the inner page headers */
+.page-hero:after{animation:breathe 9s ease-in-out infinite alternate}
+.page-hero:before{content:"";position:absolute;width:420px;height:420px;right:-130px;top:-210px;border:2px solid #d4b06a;border-radius:50%;opacity:0;pointer-events:none;animation:ripple 9s linear infinite;box-shadow:0 0 24px rgba(212,176,106,.25)}
+@keyframes ripple{0%{transform:scale(.5);opacity:0}15%{opacity:.55}100%{transform:scale(2.1);opacity:0}}
+@keyframes breathe{to{transform:scale(1.18)}}
+@media(prefers-reduced-motion:reduce){.page-hero:before,.page-hero:after{animation:none}}
+@media(min-width:861px){.phero h1 span::after{right:30%}}
+
+/* Blush tint so light and white logos stand out */
+.brand-logo{background:#f8eeee}
+.brand-name{background:#fdf8f8;border-top-color:#f2e4e4}
