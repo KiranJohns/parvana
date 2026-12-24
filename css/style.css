@@ -340,6 +340,7 @@ footer .footer-qr img{display:block;width:130px;height:auto;padding:0;border-rad
 @keyframes ripple{0%{transform:scale(.5);opacity:0}15%{opacity:.55}100%{transform:scale(2.1);opacity:0}}
 @keyframes breathe{to{transform:scale(1.18)}}
 @media(prefers-reduced-motion:reduce){.page-hero:before,.page-hero:after{animation:none}}
+<<<<<<< HEAD
 .phero h1 .sew{font-weight:inherit}
 @media(min-width:861px){
  .phero h1 span::after{content:none}
@@ -347,10 +348,16 @@ footer .footer-qr img{display:block;width:130px;height:auto;padding:0;border-rad
  .phero h1 .sew::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:3px;background:repeating-linear-gradient(90deg,#8e1530 0 13px,transparent 13px 20px);animation:sew 14s linear infinite}
 }
 @media(prefers-reduced-motion:reduce){.phero h1 .sew::after{animation:none}}
+=======
+@media(min-width:861px){.phero h1 span::after{right:30%}}
+>>>>>>> 06b975ee97bd3decf5d11c62c8de2df4af131194
 
 /* Blush tint so light and white logos stand out */
 .brand-logo{background:#f8eeee}
 .brand-name{background:#fdf8f8;border-top-color:#f2e4e4}
+<<<<<<< HEAD
 
 .whatsapp-float{display:flex;align-items:center;justify-content:center}
 .whatsapp-float svg{display:block}
+=======
+>>>>>>> 06b975ee97bd3decf5d11c62c8de2df4af131194
